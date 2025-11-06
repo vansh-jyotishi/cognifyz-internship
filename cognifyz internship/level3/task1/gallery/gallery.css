@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+.main-image {
+  width: 100%;
+  border: 2px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.gallery img {
+  width: 80px;
+  margin: 5px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border 0.3s;
+}
+
+.gallery img:hover {
+  border: 2px solid #666;
+}
+
+/* Show the selected large image */
+#img1:checked ~ .imgs #large1,
+#img2:checked ~ .imgs #large2,
+#img3:checked ~ .imgs #large3,
+#img4:checked ~ .imgs #large4 {
+  display: block;
+}
+
+/* Hide all large images by default */
+.imgs img {
+  display: none;
+  width: 100%;
+}
